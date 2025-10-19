@@ -1,0 +1,56 @@
+# Ambiente virtual
+venv/
+.env/
+.venv/
+env/
+
+# Arquivos compilados Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Banco de dados SQLite (caso não queira subir)
+db.sqlite3
+
+# Arquivos de migração (opcional, mas geralmente se mantém!)
+# Se quiser ignorar migrações iniciais, use:
+# */migrations/*.py
+# Exceto o __init__.py
+# !*/migrations/__init__.py
+
+# Configurações de ambiente
+*.env
+.env.*
+
+# Arquivos e pastas de mídia/arquivos enviados
+media/
+staticfiles/  # Se você usa 'collectstatic'
+
+# Logs
+*.log
+
+# Arquivos temporários e backups
+*.bak
+*.tmp
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp  # Arquivos temporários do Vim
+*.sublime-project
+*.sublime-workspace
+
+# Docker (se estiver usando)
+docker-compose*.yml
+Dockerfile
+
+# Arquivos de sistema
+.DS_Store  # Mac OS
+Thumbs.db  # Windows
+
+# Pipenv (se usar)
+Pipfile.lock
+
+# PyCharm
+*.iml
